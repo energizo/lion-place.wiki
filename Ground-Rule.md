@@ -1,3 +1,3 @@
-- git commit 규칙
-- git flow branch 전략
-- 코딩 컨벤션
+- ### git commit 규칙
+- ### git flow branch 전략
+- ### 코딩 컨벤션
