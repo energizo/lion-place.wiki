@@ -9,3 +9,21 @@
 이현주: themeEnroll, map - 마크업 -> css
 
 장현주: themePage 마크업 -> CSS
+
+
+#### 2023.07.30
+
+김성재: login 페이지 마크업 및 css 완성
+      login 페이지 js 작업 중
+      완성된 후 reserved 페이지 작업예정
+
+
+윤선영: reviewChoice, PlusReview, followRecent plusReview마크업 및 css 완료
+      allReview 마크업 및 css 진행중
+
+이현주: themeEnroll, themeEnroll2 마크업 및 css 완료
+      themeEnroll js 작업 중
+
+장현주: themePage, visitRecord, visitLike, reviewChoice마크업 및 css 완료
+      visitKeyword css작업중 (오늘 내에 작업 완료 예정)
+      내일 부터 js 작업 예정
