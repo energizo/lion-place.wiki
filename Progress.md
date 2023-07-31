@@ -44,3 +44,31 @@
       themePage, visitRecord, visitLike, reviewChoice마크업 및 css 완료
       visitKeyword css작업중 (오늘 내에 작업 완료 예정)
       내일 부터 js 작업 예정
+
+---
+
+#### 2023.07.30
+
+김성재: 
+
+      login page js 작업중
+      Pull request 보냄
+
+
+윤선영: 
+
+      데이터 스키마 작업 후 Pull request 보낼 예정
+      js 작업 예정
+
+
+이현주: 
+
+      map marker design js 작업 중
+      map관련 js 완성 후 map page 및 Map page 마크업 및 css 진행예정
+      Pull request 관련 merge 문제 해결하기
+
+
+장현주: 
+
+      js 작업 예정
+      Pull request 보낼 예정
